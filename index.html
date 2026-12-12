@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apotek Kimia Farma Mekargalih</title>
+  <meta
+    name="description"
+    content="Apotek Kimia Farma Mekargalih — Ingat sehat? Ingat Kimia Farma! Buka 07.00 - 22.00."
+  />
+  <link rel="icon" type="image/png" href="logo.PNG" />
+
+  <!-- Tipografi bersih & modern sesuai PDF referensi KF 3 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700;1,800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Latar pita diagonal biru & oranye sesuai PDF REFERENSI KF 3 -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-watermark"></div>
+    <svg class="diag-ribbon" viewBox="0 0 1200 900" preserveAspectRatio="none">
+      <path d="M510,0 L615,0 C535,310 645,620 960,900 L820,900 C515,610 425,305 510,0 Z" fill="#0B569D" opacity="0.16" />
+      <path d="M565,0 L645,0 C560,315 670,630 1005,900 L895,900 C575,620 475,310 565,0 Z" fill="#F5791E" opacity="0.22" />
+    </svg>
+  </div>
+
+  <!-- Konten Utama bergaya Dashboard Kartu sesuai TAMPILAN.png -->
+  <main class="page-wrapper">
+    <div class="kf3-shell">
+      <!-- 1. Header Profil dengan Logo Lingkaran Putus-putus -->
+      <header class="profile-head">
+        <div class="avatar-dashed">
+          <div class="avatar-inner">
+            <img
+              src="logo.PNG"
+              alt="Logo Apotek Kimia Farma Mekargalih"
+              class="logo-image"
+            />
+          </div>
+        </div>
+
+        <h1 class="brand-title">APOTEK KIMIA FARMA</h1>
+        <p class="brand-branch">MEKARGALIH</p>
+
+        <!-- Slogan pill dari PDF referensi KF 3 -->
+        <div class="slogan-stack" aria-label="Slogan">
+          <span class="slogan-orange">Ingat sehat?</span>
+          <span class="slogan-blue">Ingat Kimia Farma!</span>
+        </div>
+      </header>
+
+      <!-- 2. Baris 3 Kolom dengan Pemisah Vertikal (gaya TAMPILAN.png) -->
+      <section class="stats-row" aria-label="Ringkasan Layanan">
+        <div class="stat-item">
+          <span class="stat-top">
+            <span class="dot dot-orange" aria-hidden="true"></span>
+            <strong>07.00–22.00</strong>
+          </span>
+          <span class="stat-label">Jam Buka</span>
+        </div>
+      </section>
+
+      <!-- 4. Baris Asimetris 2 Kolom (Foto Sampul + Kontak Cepat WA & IG) -->
+      <section class="feature-row" aria-label="Foto Apotek dan Kontak Cepat">
+        <div class="tile-photo">
+          <img
+            src="SAMPUL.jpeg"
+            alt="Tampak depan Apotek Kimia Farma Mekargalih"
+            class="cover-image"
+          />
+          <span class="photo-tag">Mekargalih</span>
+        </div>
+
+        <div class="tile-quick">
+          <p class="quick-title">Hubungi Kami</p>
+          <p class="quick-sub">Konsultasi &amp; info produk apotek</p>
+
+          <div class="quick-links">
+            <a
+              class="quick-btn"
+              href="https://wa.me/628112157662"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="icon-green" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </span>
+              <span>0811 2157 662</span>
+            </a>
+
+            <a
+              class="quick-btn"
+              href="https://www.instagram.com/kfamekargalih?fqnt=MTkwOWloMXRkczR2OA=="
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="icon-green" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.2" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span>@kfamekargalih</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Kartu Banner Lebar: Lokasi Apotek -->
+      <a
+        class="banner-location"
+        href="https://maps.app.goo.gl/7qbPbC7x47Q5W2Jd9"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="banner-pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-6.5-5.8-6.5-11.2a6.5 6.5 0 1 1 13 0C18.5 15.2 12 21 12 21z" />
+            <circle cx="12" cy="9.8" r="2.3" />
+          </svg>
+        </span>
+        <span class="banner-copy">
+          <span class="banner-kicker">Lokasi Apotek &bull; Buka Maps &rarr;</span>
+          <span class="banner-address">
+            JL. RAYA RANCAEKEK DUSUN MUNGGANG RT.001 RW.008 DS. MEKARGALIH, KEC.JATINANGOR, KAB. BANDUNG
+          </span>
+        </span>
+      </a>
+
+      <!-- 6. Kartu Email -->
+      <a
+        class="banner-email"
+        href="mailto:Kfa.cipacing@gmail.com"
+      >
+        <span class="email-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+            <polyline points="3.5 6 12 13 20.5 6" />
+          </svg>
+        </span>
+        <span class="email-copy">
+          <span class="email-kicker">Email Resmi</span>
+          <span class="email-val">Kfa.cipacing@gmail.com</span>
+        </span>
+        <span class="email-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <!-- 7. Bagian Download Aplikasi (paling bawah) -->
+      <footer class="app-footer">
+        <p class="app-title">Download Aplikasi Kimia Farma Mobile</p>
+        <div class="store-buttons">
+          <a
+            class="store-btn"
+            href="https://play.google.com/store/apps/details?id=com.kimiafarma.online"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="store-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M3.6 2.3C3.2 2.7 3 3.3 3 4v16c0 .7.2 1.3.6 1.7l.1.1 9-9v-.2l-9-9-.1.1z" />
+              <path fill="#34A853" d="M15.7 15.1l-3-3v-.2l3-3 .1.1 3.5 2c1 .6 1 1.5 0 2.1l-3.5 2-.1-.1z" />
+              <path fill="#FBBC05" d="M15.8 15l-3.1-3.1-9 9c.3.4.9.4 1.6 0l10.5-5.9z" />
+              <path fill="#EA4335" d="M15.8 8.9L5.3 3c-.7-.4-1.3-.3-1.6.1l9 9 3.1-3.2z" />
+            </svg>
+            <span class="store-copy">
+              <span class="store-sub">Dapatkan di</span>
+              <span class="store-name">Google Play</span>
+            </span>
+          </a>
+
+          <a
+            class="store-btn"
+            href="https://apps.apple.com/id/app/kimia-farma-mobile-beli-obat/id1521628838"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.6 12.6c0-2.1 1.7-3.1 1.8-3.2-1-1.4-2.5-1.6-3-1.7-1.3-.1-2.5.8-3.1.8-.6 0-1.6-.7-2.7-.7-1.4 0-2.7.8-3.4 2.1-1.5 2.5-.4 6.3 1 8.3.7 1 1.5 2.1 2.6 2.1 1 0 1.4-.7 2.7-.7s1.6.7 2.7.7c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1-.1-2.2-.9-2.2-3.4zM14.5 6.3c.6-.7 1-1.7.9-2.7-.9 0-1.9.6-2.5 1.3-.6.6-1 1.6-.9 2.6.9.1 1.9-.5 2.5-1.2z" />
+            </svg>
+            <span class="store-copy">
+              <span class="store-sub">Unduh di</span>
+              <span class="store-name">App Store</span>
+            </span>
+          </a>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,589 @@
+:root {
+  /* Palet warna sesuai PDF REFERENSI KF 3 */
+  --bg-ice: #E9F1F3;
+  --shell-surface: rgba(255, 255, 255, 0.94);
+  --tile-surface: #F4F8FA;
+  --kf-blue: #0B569D;
+  --kf-blue-deep: #08437C;
+  --kf-orange: #F5791E;
+  --kf-green: #1CA861;
+  --text-dark: #1E242B;
+  --text-muted: #5E6B76;
+  --border-soft: rgba(11, 86, 157, 0.12);
+  --shadow-shell: 0 20px 46px rgba(11, 86, 157, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-ice);
+  color: var(--text-dark);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.45;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Latar pita diagonal & watermark toko */
+.bg-decor {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.bg-watermark {
+  position: absolute;
+  inset: 0;
+  background: url("SAMPUL.jpeg") center / cover no-repeat;
+  filter: grayscale(100%);
+  opacity: 0.055;
+}
+
+.diag-ribbon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Pembungkus tengah */
+.page-wrapper {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 14px 30px;
+}
+
+.kf3-shell {
+  width: 100%;
+  max-width: 440px;
+  background: var(--shell-surface);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid #ffffff;
+  border-radius: 30px;
+  box-shadow: var(--shadow-shell);
+  padding: 20px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeUp 0.5s ease-out both;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 1. Header Profil & Lingkaran Putus-putus (sesuai TAMPILAN.png) */
+.profile-head {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-dashed {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2.5px dashed var(--kf-orange);
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.avatar-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #ffffff;
+  padding: 3px;
+  box-shadow: 0 6px 16px rgba(11, 86, 157, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.brand-title {
+  font-size: 1.24rem;
+  font-weight: 800;
+  font-style: italic;
+  letter-spacing: 0.02em;
+  color: var(--kf-blue);
+  line-height: 1.15;
+}
+
+.brand-branch {
+  margin-top: 2px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  padding-left: 0.16em;
+  color: var(--kf-orange);
+}
+
+.slogan-stack {
+  margin-top: 8px;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+}
+
+.slogan-orange,
+.slogan-blue {
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-style: italic;
+  padding: 4px 11px;
+  border-radius: 999px;
+  color: #ffffff;
+}
+
+.slogan-orange {
+  background-color: var(--kf-orange);
+}
+
+.slogan-blue {
+  background-color: var(--kf-blue);
+}
+
+/* 2. Baris 3 Kolom dengan Pemisah Vertikal (sesuai TAMPILAN.png) */
+.stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--tile-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 10px 8px;
+}
+
+.stat-item {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-top {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  color: var(--text-dark);
+}
+
+.stat-label {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-orange {
+  background-color: var(--kf-orange);
+}
+
+.dot-green {
+  background-color: var(--kf-green);
+}
+
+.dot-blue {
+  background-color: var(--kf-blue);
+}
+
+.stat-divider {
+  width: 1px;
+  height: 26px;
+  background-color: rgba(11, 86, 157, 0.14);
+}
+
+/* 3. Strip 7 Hari (sesuai strip kalender mini di TAMPILAN.png) */
+.week-strip {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.day-pill {
+  background-color: var(--tile-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 7px 2px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.day-active {
+  border-color: var(--kf-orange);
+  background-color: #fff6ef;
+}
+
+.day-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--kf-green);
+}
+
+.day-name {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+/* 4. Baris Asimetris 2 Kolom (Foto Sampul + Hubungi Kami) */
+.feature-row {
+  display: grid;
+  grid-template-columns: 0.92fr 1.25fr;
+  gap: 10px;
+}
+
+.tile-photo {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  min-height: 156px;
+  background-color: #dce7ec;
+  border: 1px solid var(--border-soft);
+}
+
+.cover-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  display: block;
+}
+
+.photo-tag {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  transform: translateX(-50%);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: rgba(11, 86, 157, 0.88);
+  color: #ffffff;
+  font-size: 0.64rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.tile-quick {
+  background-color: var(--tile-surface);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.quick-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--kf-blue);
+}
+
+.quick-sub {
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+  margin-bottom: 8px;
+}
+
+.quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.quick-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-soft);
+  text-decoration: none;
+  color: var(--text-dark);
+  font-size: 0.74rem;
+  font-weight: 600;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quick-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--kf-green);
+  box-shadow: 0 6px 14px rgba(28, 168, 97, 0.12);
+}
+
+.icon-green {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background-color: var(--kf-green);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon-green svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* 5. Banner Lokasi (kartu aksen lebar seperti banner bawah TAMPILAN.png) */
+.banner-location {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 14px;
+  border-radius: 20px;
+  background: linear-gradient(125deg, var(--kf-blue) 0%, var(--kf-blue-deep) 100%);
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(11, 86, 157, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.banner-location:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(11, 86, 157, 0.28);
+}
+
+.banner-pin {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background-color: var(--kf-orange);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.banner-pin svg {
+  width: 23px;
+  height: 23px;
+}
+
+.banner-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.banner-kicker {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ffd3ad;
+}
+
+.banner-address {
+  font-size: 0.74rem;
+  font-weight: 600;
+  line-height: 1.38;
+  color: #ffffff;
+}
+
+/* 6. Banner Email */
+.banner-email {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 18px;
+  background-color: var(--tile-surface);
+  border: 1px solid var(--border-soft);
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.banner-email:hover {
+  transform: translateY(-1px);
+  border-color: var(--kf-green);
+}
+
+.email-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background-color: var(--kf-green);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.email-badge svg {
+  width: 19px;
+  height: 19px;
+}
+
+.email-copy {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.email-kicker {
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.email-val {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  overflow-wrap: anywhere;
+}
+
+.email-arrow {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--kf-blue);
+}
+
+/* 7. Download Aplikasi Kimia Farma Mobile */
+.app-footer {
+  padding-top: 10px;
+  border-top: 1px dashed rgba(11, 86, 157, 0.18);
+  text-align: center;
+}
+
+.app-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--kf-blue);
+  margin-bottom: 9px;
+}
+
+.store-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.store-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 14px;
+  background-color: var(--kf-blue);
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 6px 14px rgba(11, 86, 157, 0.2);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.store-btn:hover {
+  background-color: var(--kf-orange);
+  transform: translateY(-2px);
+}
+
+.store-btn:active {
+  transform: scale(0.98);
+}
+
+.store-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.store-copy {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  line-height: 1.15;
+}
+
+.store-sub {
+  font-size: 0.58rem;
+  opacity: 0.88;
+}
+
+.store-name {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Responsif untuk ponsel kecil */
+@media (max-width: 480px) {
+  .page-wrapper {
+    padding: 14px 10px 24px;
+  }
+
+  .kf3-shell {
+    padding: 16px 12px 16px;
+    border-radius: 26px;
+  }
+}
+
+@media (max-width: 360px) {
+  .feature-row,
+  .store-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .tile-photo {
+    min-height: 140px;
+  }
+}
